@@ -1,0 +1,1 @@
+If you have any issue, please contact our team at [support@algolia.com](mailto:support@algolia.com).
