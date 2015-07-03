@@ -35,6 +35,15 @@ ASAPIClient *apiClient = [ASAPIClient apiClientWithApplicationID:@"YourApplicati
 Client *apiClient = [Client clientWithAppID:@"YourApplicationID" apiKey:@"YourAPIKey"];
 ```
 
+## Class name
+
+Objective-C API Client | Swift API Client
+--- | ---
+ASAPClient | Client
+ASRemoteIndex | Index
+ASQuery | Query
+ASBrowseIterator | BrowseIterator
+
 ## Callback conventions
 
 **Objective-C API Client**
@@ -59,6 +68,12 @@ Client *apiClient = [Client clientWithAppID:@"YourApplicationID" apiKey:@"YourAP
 ## When should I use the Swift API Client?
 
 If your project is in Swift or partially in Swift, you should use the Swift API Client. We don't support Swift in our Objective-C API Client.
+
+## When not migrate to the Swift API Client?
+
+If your project is Objective-C only and you don't plan to use Swift, it is maybe better to continue to use the Objective-C API Client.
+
+Also, you should know that `query.queryType`, `query.removeWordsIfNoResult` and `query.typoTolerance` are **not accessible** in Objective-C.
 
 ## Can I still use the Objective-C API Client?
 
