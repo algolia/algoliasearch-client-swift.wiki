@@ -1,4 +1,58 @@
+This guide explains how to migrate your code from the Objective-C API Client to the Swift API Client.
+
 If you have any issue, please contact our team at [support@algolia.com](mailto:support@algolia.com).
+
+# Migrate your code to Swift API Client
+
+## Where to find the Swift API Client?
+
+The latest version can always be found on [GitHub](https://github.com/algolia/algoliasearch-client-swift) and [CocoaPods](https://cocoapods.org/pods/AlgoliaSearch-Client-Swift).
+
+**Objective-C API Client**
+```
+pod 'AlgoliaSearch-Client', '~> 3.5'
+```
+
+**Swift API Client**
+```
+use_frameworks!
+pod 'AlgoliaSearch-Client-Swift', '~> 1.4'
+```
+
+## Initialization
+
+**Objective-C API Client**
+```objc
+#import "ASAPIClient.h"
+
+ASAPIClient *apiClient = [ASAPIClient apiClientWithApplicationID:@"YourApplicationID" apiKey:@"YourAPIKey"];
+```
+
+**Swift API Client**
+```objc
+#import "AlgoliaSearch-Swift.h"
+
+Client *apiClient = [Client clientWithAppID:@"YourApplicationID" apiKey:@"YourAPIKey"];
+```
+
+## Callback conventions
+
+**Objective-C API Client**
+```objc
+[index search:query success:^(ASRemoteIndex *index, ASQuery *query, NSDictionary *result) {
+    // no error
+} failure:^(ASRemoteIndex *index, ASQuery *query, NSString *errorMessage) {
+    // error
+}];
+```
+
+**Swift API Client**
+```objc
+[index search:query block:^(NSDictionary * content, NSError * error) {
+    // error `nil` or `NSError` object
+    // content contains the results if no error
+}];
+```
 
 # FAQ
 
