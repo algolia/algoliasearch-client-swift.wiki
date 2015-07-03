@@ -58,7 +58,7 @@ Client *apiClient = [Client clientWithAppID:@"YourApplicationID" apiKey:@"YourAP
 
 ## When should I use the Swift API Client?
 
-If your project is in Swift or partially in Swift, you should use the Swift API Client. We don't support Swift in the Objective-C API Client.
+If your project is in Swift or partially in Swift, you should use the Swift API Client. We don't support Swift in our Objective-C API Client.
 
 ## Can I still use the Objective-C API Client?
 
