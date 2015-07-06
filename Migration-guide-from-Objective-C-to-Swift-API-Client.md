@@ -11,7 +11,7 @@ If you have any issue, please contact our team at [support@algolia.com](mailto:s
  1. [Callback conventions](#callback-conventions)
 1. [FAQ](#faq)
  1. [When should I use the Swift API Client?](#when-should-i-use-the-swift-api-client)
- 1. [When not migrate to the Swift API Client?](#when-not-migrate-to-the-swift-api-client)
+ 1. [When should I not migrate to the Swift API Client?](#when-should-i-not-migrate-to-the-swift-api-client)
  1. [Can I still use the Objective-C API Client?](#can-i-still-use-the-objective-c-api-client)
 
 # Migrate your code to Swift API Client
