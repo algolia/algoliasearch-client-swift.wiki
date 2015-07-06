@@ -81,7 +81,7 @@ ASBrowseIterator | BrowseIterator
 
 If your project is in Swift or partially in Swift, you should use the Swift API Client. We don't support Swift in our Objective-C API Client.
 
-## When not migrate to the Swift API Client?
+## When should I not migrate to the Swift API Client?
 
 If your project is Objective-C only and you don't plan to use Swift, it is maybe better to continue to use the Objective-C API Client.
 
