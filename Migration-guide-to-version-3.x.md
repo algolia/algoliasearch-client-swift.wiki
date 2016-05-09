@@ -42,7 +42,6 @@ Goals 2 and 3 together lead to some compromises regarding the parameter types: a
 
 - Enums are typed `String`, because in the end, the underlying value is always a string when calling the API. For convenience, an enum-typed alias is also available (from Swift only) with a trailing underscore.
 
-Goal 4 lead to removing some parameters when an adequate type could not be found without a huge overhead. Note that *the low-level accessors can still be used to access those parameters*.
  
 
 ### Detailed changes
@@ -53,14 +52,14 @@ Properties have undergone the following changes:
 - `aroundLatLongViaIP` has been renamed `aroundLatLngViaIP` (note the missing O).
 - `facetFilters` is now typed `[AnyObject]?`, using the same JSON notation as the REST API.
 - `facetFiltersRaw` has been removed. (The equivalent would now be: `set("facetFilters", rawValue)`.)
-- `filters` has been removed because it cannot be adequately typed (see above).
+- `filters` is now typed `String?`.
 - `fullTextQuery` has been removed. (It was just an alias of `query`.)
 - `ignorePlural` has been renamed to `ignorePlurals` (with a trailing S).
 - `insideBoundingBox` is now typed `[GeoRect]?`.
 - `insidePolygon` is now typed `[LatLng]?`.
 - `minWordSizeForApprox1` has been renamed to `minWordSizefor1Typo`.
 - `minWordSizeForApprox2` has been renamed to `minWordSizefor2Typos`.
-- `numericFilters` has been removed because it cannot be adequately typed (see above)
+- `numericFilters` is now typed `[AnyObject]?`, using the same JSON notation as the REST API.
 - `optionalTagFilters` has been removed because it is not part of the public API.
 - `optionalWordsMinimumMatched` has been removed.
 - `queryType` is now typed `String?` (see above), with an enum-typed alias `queryType_`.
