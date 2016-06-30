@@ -44,7 +44,7 @@ ASAPIClient *apiClient = [ASAPIClient apiClientWithApplicationID:@"YourApplicati
 ```objc
 #import "AlgoliaSearch-Swift.h"
 
-Client *apiClient = [Client clientWithAppID:@"YourApplicationID" apiKey:@"YourAPIKey"];
+Client *apiClient = [[Client alloc] initWithAppID:@"YourApplicationID" apiKey:@"YourAPIKey"];
 ```
 
 ## Class name
