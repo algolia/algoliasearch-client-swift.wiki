@@ -69,7 +69,7 @@ ASBrowseIterator | BrowseIterator
 
 **Swift API Client**
 ```objc
-[index search:query block:^(NSDictionary * content, NSError * error) {
+[index search:query completionHandler:^(NSDictionary * content, NSError * error) {
     // error `nil` or `NSError` object
     // content contains the results if no error
 }];
