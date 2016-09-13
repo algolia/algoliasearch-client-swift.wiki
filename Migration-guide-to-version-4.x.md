@@ -1,8 +1,8 @@
 # Overview
 
-The main purpose of version 4 is support for **Swift 3** (#74). It was also the opportunity to improve a few areas where a breaking change was required.
+The main purpose of version 4 is to support **Swift 3** ([#74](https://github.com/algolia/algoliasearch-client-swift/issues/74)). It was also the opportunity to improve the “look and feel” of the library. Apart from that, no new major features were introduced.
 
-**Note:** *Since the Swift API Client is distributed in source form, in order to user version 4, you need to adopt Swift 3 in your own project.*
+*Note: Since the Swift API Client is distributed in source form, in order to user version 4, you need to adopt Swift 3 in your own project.*
 
 **Objective-C bridging** has been revised (and, we hope, improved):
 
@@ -10,11 +10,11 @@ The main purpose of version 4 is support for **Swift 3** (#74). It was also the 
 
 ![Code completion with version 4](https://github.com/algolia/algoliasearch-client-swift/blob/v4/doc/img/code-completion-Query-v4.png)
 
-... compared to the previous situation:
+… compared to the previous situation:
 
 ![Code completion with version 3](https://github.com/algolia/algoliasearch-client-swift/blob/v4/doc/img/code-completion-Query-v3.png)
 
-**Note:** Seen from Objective-C, the `Query` class still contains all properties with Objective-C compatible types (as before).
+*Note: Seen from Objective-C, the `Query` class still contains all properties with Objective-C compatible types (as before).*
 
 - Method names in Objective-C have been remapped to feel more natural (see below).
 
@@ -31,11 +31,11 @@ Here is a detailed list of changes:
 
 Class `Client`:
 
-- Constant `ErrorDomain` removed. Error handling now uses dedicated error types: `HTTPError` and `InvalidJSON`
+- Constant `ErrorDomain` removed. Error handling now uses dedicated error types: `HTTPError` and `InvalidJSONError`
 - Properties `timeout` and `searchTimeout` are now writable
 - Method `setHeader(_:value:)` renamed to `setHeader(withName:to:)`
 - Method `getHeader(_:)` renamed to `header(withName:)`
-- Method `getIndex(_:)` renamed to `index(withName:)`. Also, it caches instances between calls, so that the same instance is returned if the method is called twice with the same index name (and before the index is released by the caller).
+- Method `getIndex(_:)` renamed to `index(withName:)`
 - Method `deleteIndex(_:completionHandler:)` renamed to `deleteIndex(withName:completionHandler:)`
 - Method `moveIndex(_:to:completionHandler:)` renamed to `moveIndex(from:to:completionHandler:)`
 - Method `copyIndex(_:to:completionHandler:)` renamed to `copyIndex(from:to:completionHandler:)`
@@ -67,7 +67,8 @@ Class `Index`:
 
 Class `MirroredIndex`:
 
-- Constants now lower camel case, except notification names. (This in theory breaks the Swift API Design Guidelines, but the system APIs follow the same convention.)
+- Constants now lower camel case
+    - … except notification names (which in theory contradicts the Swift API Design Guidelines, but the system APIs follow the same convention)
 - Notification names now typed `Notification.Name` (`NSNotificationName` in Objective-C)
 - Method `browseMirror(_:completionHandler:)` renamed to `browseMirror(query:completionHandler:)`
 - Method `browseMirrorFrom(_:completionHandler:)` renamed to `browseMirror(from:completionHandler:)`
