@@ -2,7 +2,7 @@
 
 The main purpose of version 4 is support for **Swift 3** (#74). It was also the opportunity to improve a few areas where a breaking change was required.
 
-*Note: Since the Swift API Client is distributed in source form, in order to user version 4, you need to adopt Swift 3 in your own project.*
+**Note:** *Since the Swift API Client is distributed in source form, in order to user version 4, you need to adopt Swift 3 in your own project.*
 
 **Objective-C bridging** has been revised (and, we hope, improved):
 
@@ -22,7 +22,7 @@ The main purpose of version 4 is support for **Swift 3** (#74). It was also the 
 
 # Changes
 
-**Note:** Most changes are just a side effect of complying with the [Swift API Design Guidelines](https://swift.org/documentation/api-design-guidelines/), especially regarding argument labeling and using lower camel case for anything else but type (class and protocol) names.
+**Note:** Most changes are just a side effect of complying with the [Swift API Design Guidelines](https://swift.org/documentation/api-design-guidelines/), especially regarding **argument labeling** and using **lower camel case** for anything else but type (class and protocol) names.
 
 Here is a detailed list of changes:
 
