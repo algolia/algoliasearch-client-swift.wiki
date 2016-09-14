@@ -36,6 +36,7 @@ Class `Client`:
 - Method `setHeader(_:value:)` renamed to `setHeader(withName:to:)`
 - Method `getHeader(_:)` renamed to `header(withName:)`
 - Method `getIndex(_:)` renamed to `index(withName:)`
+    - Also, `Index` instances are now shared among a given `Client`
 - Method `deleteIndex(_:completionHandler:)` renamed to `deleteIndex(withName:completionHandler:)`
 - Method `moveIndex(_:to:completionHandler:)` renamed to `moveIndex(from:to:completionHandler:)`
 - Method `copyIndex(_:to:completionHandler:)` renamed to `copyIndex(from:to:completionHandler:)`
