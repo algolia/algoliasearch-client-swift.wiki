@@ -8,11 +8,11 @@ The main purpose of version 4 is to support **Swift 3** ([#74](https://github.co
 
 - The `Query` class as seen from Swift no longer uses suboptimal types like `NSNumber`. As a consequence, the infamous underscore-suffixed properties are no longer necessary. You can enjoy clean auto-completion:
 
-![Code completion with version 4](https://github.com/algolia/algoliasearch-client-swift/blob/v4/doc/img/code-completion-Query-v4.png)
+![Code completion with version 4](https://github.com/algolia/algoliasearch-client-swift/blob/master/doc/img/code-completion-Query-v4.png)
 
 … compared to the previous situation:
 
-![Code completion with version 3](https://github.com/algolia/algoliasearch-client-swift/blob/v4/doc/img/code-completion-Query-v3.png)
+![Code completion with version 3](https://github.com/algolia/algoliasearch-client-swift/blob/master/doc/img/code-completion-Query-v3.png)
 
 *Note: Seen from Objective-C, the `Query` class still contains all properties with Objective-C compatible types (as before).*
 
